@@ -1,12 +1,14 @@
 ## AI Vue Code Chat
 
+<img width="250" height="150" alt="Google_Gemini_logo svg" src="https://github.com/user-attachments/assets/1c2d1ced-baea-41b0-8263-63e5cb6d0c83" /> 
+
 An AI‑powered code assistant for your Vue projects. Ask natural‑language questions about your own codebase; the app retrieves the most relevant code snippets (RAG) and lets Gemini answer with your context.
 
 - Frontend: Vue 3 + Vite + Tailwind CSS
 - Backend: Node.js (Express) + Gemini (Google AI) for embeddings and generation
 - Ingestion: one‑time script that embeds your Vue source into `embeddings.json`
 
-<img style="width:100%; height:auto" alt="localhost_5173_" src="https://github.com/user-attachments/assets/09f64a0d-45bb-41b0-ba48-11c4187a8e92" />
+<img style="width:100%; height:auto" alt="localhost_5173_" src="https://github.com/user-attachments/assets/fddaefb0-1663-46c3-b099-ae496d57d9d3" />
 
 ### Why this project
 
